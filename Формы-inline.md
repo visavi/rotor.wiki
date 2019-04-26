@@ -9,7 +9,7 @@
 
             <button class="btn btn-primary">Добавить</button>
         </div>
-        {!! textError('user') !!}
+        <div class="invalid-feedback">{{ textError('user') }}</div>
     </form>
 </div>
 ```
