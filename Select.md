@@ -11,5 +11,5 @@
         @endforeach
      </select>
 
-    {!! textError('themes') !!}
+    <div class="invalid-feedback">{{ textError('themes') }}</div>
 </div>
